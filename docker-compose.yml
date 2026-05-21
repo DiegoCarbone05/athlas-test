@@ -1,0 +1,7 @@
+services:
+  athlas-test:
+    build: .
+    container_name: athlas-test
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
