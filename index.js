@@ -1,11 +1,46 @@
-const express = require('express');
+const express = require("express");
 const app = express();
 const port = 3000;
 
-app.get('/', (req, res) => {
+app.get("/", (req, res) => {
   res.send(`
-    ############### ATHLAS SERVER CONECTED ###############
-    BIENVENIDO A ATHLAS SERVER, SI ESTAS VIENDO ESTE MENSAJE ES PORQUE EL SERVIDOR ESTA FUNCIONANDO CORRECTAMENTE
+    <!DOCTYPE html>
+        <html lang="es">
+        <head>
+            <meta charset="UTF-8">
+            <title>ATLAS SERVER</title>
+            <style>
+                body { font-family: sans-serif;}
+            </style>
+        </head>
+        <body style="background-color: black; color: #FFF; font-family: monospace;">
+            
+            <pre>
+            
+             %%%%%%%%%%                   %%%%%%       %%%%%%%%%%%%%%%%%%%%%%%%%%                  %%%%%%            %%%%%%%%%%%%  
+%%%%%%%%%%%%%%%%%%%%%%%                  %%%%%%%%      %%%%%%%%%%%%%%%%%%%%%%%%%%                 %%%%%%%%         %%%%%%%%%%%%%%% 
+ %%%%%%%%%%%%%%%%%%%%%                   %%%%%%%%%            %%%%%        %%%%%%                %%%%%%%%%%       %%%%%%%     %%%  
+#***##%%%%%%%%%%%%%%%%                 %%%%%%%%%%%%           %%%%%        %%%%%%                %%%%%%%%%%%      %%%%%%           
+********#%%%%%%%%%%%%%                 %%%%%  %%%%%%          %%%%%        %%%%%%               %%%%%  %%%%%%     %%%%%%%%%%%      
+           #%%%%%%%%%%                %%%%%    %%%%%%         %%%%%        %%%%%%              %%%%%    %%%%%%      %%%%%%%%%%%%%  
+           **#%%%%%%%%               %%%%%%%%%%%%%%%%         %%%%%        %%%%%%             %%%%%%%%%%%%%%%%%         %%%%%%%%%%%
+            ***%%%%%%%              %%%%%%%%%%%%%%%%%%        %%%%%        %%%%%%            %%%%%%%%%%%%%%%%%%               %%%%%
+            ****#%%%%%             %%%%%%%%%%%%%%%%%%%%       %%%%%        %%%%%%           %%%%%%%%%%%%%%%%%%%%%%%%%%%%      %%%%%%
+             ***  %%%              %%%%%          %%%%%%      %%%%%        %%%%%%%%%%%%%%%%%%%%%%          %%%%%%%%%%%%%%%%%%%%%%%%
+             **                   %%%%%            %%%%%%     %%%%%        %%%%%%%%%%%%%%%%%%%%%            %%%%%%%%%%%%%%%%%%%%   
+
+
+            </pre>
+
+            <h1>BIENVENIDO</h1>
+            <p>USTED SE HA CONECTADO A LA RED ATHLAS DE CARBONE SOFTWARE</p>
+
+            <br/>
+
+
+
+        </body>
+        </html>
     `);
 });
 
